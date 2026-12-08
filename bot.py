@@ -4,8 +4,8 @@ from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
 logging.basicConfig(level=logging.INFO)
 
-BOT_TOKEN = "9296306156:AAE0_RHdxFf6sIU-2wF9UbOqJoMq0gOrfiQ"
-ADMIN_ID = 7382151908  # Replace with the designated numeric Telegram ID
+BOT_TOKEN = "9264243181:AAFri9gDSaqugx4b49p-gOFbF6ks8KhVXBs"
+ADMIN_ID = 8058921925  # Replace with the designated numeric Telegram ID
 PHOTO_PATH = "botpics.jpg"  # Or a direct https:// image URL
 
 
@@ -33,32 +33,32 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     keyboard = [
         [
             InlineKeyboardButton(
-                "JOIN CHANNEL NOW", url="https://t.me/pay1cashapp"
+                "JOIN CHANNEL NOW", url="https://t.me/ghanacash_mining_platform"
             )
         ],
         [
             InlineKeyboardButton(
                 "WATCH THE FULL VIDEO TUTORIAL",
-                url="https://t.me/pay1cashapp/579",
+                url="https://t.me/ghanacash_mining_platform/7",
             )
         ],
     ]
     reply_markup = InlineKeyboardMarkup(keyboard)
 
-    caption = """👋 Welcome to the CashApp Tutorial Bot!
+    caption = """👋 Welcome to the GhanaCash Tutorial Bot!
 
-I’m here to guide you step-by-step so you can start earning on CashApp the right way.
+I’m here to guide you step-by-step so you can start earning on GhanaCash the right way.
 
 ✅ What you’ll get:
 • A valid referral link
 • How to register correctly
-• Full video tutorial on how CashApp works
+• Full video tutorial on how GhanaCash works
 
 Join our official Telegram channel to get the complete tutorial and updates:
 
-➡️ https://t.me/pay1cashapp
+➡️ https://t.me/ghanacash_mining_platform
 
-Let’s start making that monthly cash! 💰"""
+Let’s start making that daily cash! 💰"""
 
     with open(PHOTO_PATH, "rb") as photo_file:
         await update.message.reply_photo(
